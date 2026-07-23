@@ -1,0 +1,10 @@
+{
+  "name": "GATE OS - Personal GATE Preparation Operating System",
+  "short_name": "GATE OS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080a13",
+  "theme_color": "#080a13",
+  "description": "Ronak's offline-first personal GATE preparation operating system.",
+  "icons": []
+}
